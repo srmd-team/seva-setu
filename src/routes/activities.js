@@ -26,3 +26,11 @@ router.post('/', (req, res) => {
 });
 
 export default router;
+
+// Seeded for Session 2 (legacy code exercise) — deliberately uncommented,
+// unclear naming. Not used by any route; exists for participants to explain.
+// (filters activities `a` to those within date range `b`, with sevaks_needed
+// `n` still greater than zero)
+export function f(a, b) {
+  return a.filter(x => x.d >= b.s && x.d <= b.e && x.n > 0);
+}
