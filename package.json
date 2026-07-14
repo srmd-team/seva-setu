@@ -1,0 +1,20 @@
+{
+  "name": "seva-setu",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Training sandbox app for SRMD AI coding sessions — coordinates sevaks and seva activities.",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "better-sqlite3": "^11.3.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.0",
+    "supertest": "^7.0.0"
+  }
+}
